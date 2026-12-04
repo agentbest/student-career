@@ -347,6 +347,19 @@
   .lpshare__done{font-size:.75rem;font-weight:700}
   @media(max-width:640px){.lpshare__btn{width:42px;height:42px}}
 </style>
+  <style>
+    .lp-photo {
+      display: block;
+      width: min(calc(100% - 40px), 760px);
+      height: auto;
+      margin: clamp(24px, 4vw, 48px) auto 0;
+      border-radius: 14px;
+    }
+    .lp-photo--hero { width: min(calc(100% - 40px), 920px); }
+    @media (max-width: 600px) {
+      .lp-photo { width: calc(100% - 32px); border-radius: 10px; }
+    }
+  </style>
 </head>
 <body>
 
@@ -425,6 +438,7 @@
         </div>
       </div>
     </div>
+    <img class="lp-photo lp-photo--hero" src="./lp-images/hero.webp" width="1440" height="960" alt="キャンパスで初めての就職先を考える大学生" fetchpriority="high" decoding="async">
   </section>
 
   <!-- PROBLEM -->
@@ -481,6 +495,7 @@
         <div class="mcell rv"><div class="big"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h13l-3-3M17 17H4l3 3"/></svg></div><h3>ミスマッチを、事前に防ぐ</h3><p>社風・事業フェーズ・任される役割まで事前にすり合わせ。入ってから後悔しない選択を。</p></div>
       </div>
     </div>
+    <img class="lp-photo" src="./lp-images/detail.webp" width="1200" height="800" alt="キャリアメンターとビジネスケースを検討する学生" loading="lazy" decoding="async">
   </section>
 
   <!-- DESTINATIONS -->
@@ -501,6 +516,7 @@
       </div>
       <p class="dest-note rv">※ 上記は領域イメージです。実在の企業名・ロゴは含みません。あなたの志向に合わせて最適な企業をご提案します。</p>
     </div>
+    <img class="lp-photo" src="./lp-images/context.webp" width="1200" height="800" alt="スタートアップで分析結果を発表する学生" loading="lazy" decoding="async">
   </section>
 
   <!-- FAQ -->
